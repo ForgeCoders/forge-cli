@@ -10,13 +10,14 @@ A command-line tool for the ForgeCoders open-source community.
 
 ## 🚀 Getting Started
 
-### Requirements
+See the full [Installation Guide](docs/installation.md) for requirements, optional virtualenv setup, usage examples, and troubleshooting.
 
-- Python 3.10+
+### Quick start
 
-### Run
 ```bash
-python src/main.py
+git clone https://github.com/ForgeCoders/forge-cli.git
+cd forge-cli
+python3 src/main.py
 ```
 
 ## 🗺 Roadmap
