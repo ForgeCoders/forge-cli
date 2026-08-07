@@ -25,7 +25,8 @@ python3 src/main.py
 - [ ] init command
 - [ ] version command
 - [ ] help command
-- [ ] project templates
+- [ ] automated tests
+- [ ] first stable release
 
 ## 🤝 Contributing
 
