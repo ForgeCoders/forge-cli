@@ -3,10 +3,8 @@ A command-line tool for the ForgeCoders open-source community.
 
 ## ✨ Features
 
-- Initialize new projects
-- Display CLI version
-- Show help information
-- Future automation tools
+- Run without arguments to see the welcome banner.
+- Use `help`, `-h` or `--help` to list available commands and options.
 
 ## 🚀 Getting Started
 
@@ -18,14 +16,15 @@ See the full [Installation Guide](docs/installation.md) for requirements, option
 git clone https://github.com/ForgeCoders/forge-cli.git
 cd forge-cli
 python3 src/main.py
+python3 src/main.py help
 ```
 
 ## 🗺 Roadmap
 
 - [ ] init command
 - [ ] version command
-- [ ] help command
-- [ ] automated tests
+- [x] help command
+- [x] [automated CLI tests](tests/README.md)
 - [ ] first stable release
 
 ## 🤝 Contributing
